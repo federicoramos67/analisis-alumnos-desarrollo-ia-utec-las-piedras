@@ -1,0 +1,174 @@
+{
+  "overall": {
+    "n": 81,
+    "mean": 90.50148148148148,
+    "median": 92.93,
+    "std_population": 6.779343919440297,
+    "variance_population": 45.95950397805213,
+    "min": 71.76,
+    "max": 98.56,
+    "iqr": 10.350000000000009,
+    "percentiles": {
+      "25": 85.91,
+      "50": 92.93,
+      "75": 96.26,
+      "90": 97.43,
+      "95": 97.79
+    },
+    "pass_rate_pct": 100.0,
+    "count_95_plus": 30,
+    "count_97_plus": 11
+  },
+  "shifts": {
+    "matutino": {
+      "n": 42,
+      "mean": 90.51428571428572,
+      "median": 91.465,
+      "std_population": 6.178175159326557,
+      "variance_population": 38.16984829931973,
+      "min": 74.93,
+      "max": 98.56,
+      "iqr": 10.482500000000002,
+      "percentiles": {
+        "25": 85.895,
+        "50": 91.465,
+        "75": 96.3775,
+        "90": 97.14800000000001,
+        "95": 97.7795
+      },
+      "pass_rate_pct": 100.0,
+      "count_95_plus": 15,
+      "count_97_plus": 6
+    },
+    "vespertino": {
+      "n": 39,
+      "mean": 90.48769230769231,
+      "median": 93.58,
+      "std_population": 7.372109415808937,
+      "variance_population": 54.347997238658785,
+      "min": 71.76,
+      "max": 97.95,
+      "iqr": 9.29000000000002,
+      "percentiles": {
+        "25": 86.78999999999999,
+        "50": 93.58,
+        "75": 96.08000000000001,
+        "90": 97.49000000000001,
+        "95": 97.739
+      },
+      "pass_rate_pct": 100.0,
+      "count_95_plus": 15,
+      "count_97_plus": 5
+    }
+  },
+  "distribution": {
+    "overall": [
+      {
+        "band": "0–70",
+        "count": 0,
+        "density_pct_per_point": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "band": "70–80",
+        "count": 7,
+        "density_pct_per_point": 0.8641975308641975,
+        "share_pct": 8.641975308641975
+      },
+      {
+        "band": "80–90",
+        "count": 25,
+        "density_pct_per_point": 3.0864197530864197,
+        "share_pct": 30.864197530864196
+      },
+      {
+        "band": "90–95",
+        "count": 19,
+        "density_pct_per_point": 4.691358024691358,
+        "share_pct": 23.45679012345679
+      },
+      {
+        "band": "95–100 (incl.)",
+        "count": 30,
+        "density_pct_per_point": 7.407407407407407,
+        "share_pct": 37.03703703703704
+      }
+    ],
+    "matutino": [
+      {
+        "band": "0–70",
+        "count": 0,
+        "density_pct_per_point": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "band": "70–80",
+        "count": 2,
+        "density_pct_per_point": 0.47619047619047616,
+        "share_pct": 4.761904761904762
+      },
+      {
+        "band": "80–90",
+        "count": 18,
+        "density_pct_per_point": 4.285714285714286,
+        "share_pct": 42.857142857142854
+      },
+      {
+        "band": "90–95",
+        "count": 7,
+        "density_pct_per_point": 3.3333333333333335,
+        "share_pct": 16.666666666666668
+      },
+      {
+        "band": "95–100 (incl.)",
+        "count": 15,
+        "density_pct_per_point": 7.142857142857143,
+        "share_pct": 35.714285714285715
+      }
+    ],
+    "vespertino": [
+      {
+        "band": "0–70",
+        "count": 0,
+        "density_pct_per_point": 0.0,
+        "share_pct": 0.0
+      },
+      {
+        "band": "70–80",
+        "count": 5,
+        "density_pct_per_point": 1.2820512820512822,
+        "share_pct": 12.820512820512821
+      },
+      {
+        "band": "80–90",
+        "count": 7,
+        "density_pct_per_point": 1.794871794871795,
+        "share_pct": 17.94871794871795
+      },
+      {
+        "band": "90–95",
+        "count": 12,
+        "density_pct_per_point": 6.153846153846154,
+        "share_pct": 30.76923076923077
+      },
+      {
+        "band": "95–100 (incl.)",
+        "count": 15,
+        "density_pct_per_point": 7.6923076923076925,
+        "share_pct": 38.46153846153846
+      }
+    ]
+  },
+  "benchmark": {
+    "score": 91.18,
+    "shift": "matutino",
+    "rank": 46,
+    "n": 81,
+    "strictly_higher": 45,
+    "ties_including_target": 1,
+    "percentile_rank_le_pct": 44.44444444444444,
+    "z_score": 0.10008616269973045,
+    "difference_from_mean_pp": 0.6785185185185298,
+    "difference_from_median_pp": -1.75
+  }
+}
