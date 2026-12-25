@@ -1,0 +1,12 @@
+grupo,desde,hasta,incluye_hasta,cantidad
+general,0,70,0,0
+general,70,80,0,7
+general,80,90,0,25
+general,90,95,0,19
+general,95,100,1,30
+matutino,0,90,0,20
+matutino,90,95,0,7
+matutino,95,100,1,15
+vespertino,0,90,0,12
+vespertino,90,95,0,12
+vespertino,95,100,1,15

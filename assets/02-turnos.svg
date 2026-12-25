@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800" role="img" aria-label="¿Se parecen los resultados de ambos turnos?">
+<title>¿Se parecen los resultados de ambos turnos?</title>
+<rect width="1400" height="800" fill="#101827"/>
+<rect width="12" height="800" fill="#77b8ff"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="55.00" y="52.00" font-size="19" font-weight="700" fill="#77b8ff" text-anchor="start">UTEC EN DATOS  /  RESULTADOS ACADÉMICOS</text>
+<text x="1345.00" y="52.00" font-size="19" font-weight="700" fill="#b8c5d6" text-anchor="end">LAS PIEDRAS  /  02</text>
+<text x="55.00" y="115.00" font-size="42" font-weight="700" fill="#f5f7fa" text-anchor="start">¿Se parecen los resultados de ambos turnos?</text>
+<text x="55.00" y="160.00" font-size="24" font-weight="400" fill="#b8c5d6" text-anchor="start">Frecuencias relativas por turno · grupos de distinto tamaño comparados sobre la misma escala</text>
+<rect x="55.00" y="198.00" width="1290.00" height="454.00" rx="22" fill="#18263a"/>
+<rect x="925.00" y="224.00" width="15.00" height="15.00" rx="3" fill="#77b8ff"/>
+<text x="949.00" y="239.00" font-size="18" font-weight="700" fill="#b8c5d6" text-anchor="start">Matutino (n=42)</text>
+<rect x="1130.00" y="224.00" width="15.00" height="15.00" rx="3" fill="#f5b86b"/>
+<text x="1154.00" y="239.00" font-size="18" font-weight="700" fill="#b8c5d6" text-anchor="start">Vespertino (n=39)</text>
+<line x1="315.00" y1="269.00" x2="315.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="315.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">0%</text>
+<line x1="492.00" y1="269.00" x2="492.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="492.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">20%</text>
+<line x1="669.00" y1="269.00" x2="669.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="669.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">40%</text>
+<line x1="846.00" y1="269.00" x2="846.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="846.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">60%</text>
+<line x1="1023.00" y1="269.00" x2="1023.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="1023.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">80%</text>
+<line x1="1200.00" y1="269.00" x2="1200.00" y2="596.00" stroke="#34455b" stroke-width="1" stroke-linecap="round"/>
+<text x="1200.00" y="625.00" font-size="18" font-weight="400" fill="#b8c5d6" text-anchor="middle">100%</text>
+<text x="90.00" y="320.00" font-size="23" font-weight="700" fill="#f5f7fa" text-anchor="start">Menos de 90%</text>
+<rect x="315.00" y="286.00" width="421.43" height="24.00" rx="7" fill="#77b8ff"/>
+<text x="748.43" y="306.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">47,6%  (20)</text>
+<rect x="315.00" y="320.00" width="272.31" height="24.00" rx="7" fill="#f5b86b"/>
+<text x="599.31" y="340.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">30,8%  (12)</text>
+<text x="90.00" y="425.00" font-size="23" font-weight="700" fill="#f5f7fa" text-anchor="start">90 a menos de 95%</text>
+<rect x="315.00" y="391.00" width="147.50" height="24.00" rx="7" fill="#77b8ff"/>
+<text x="474.50" y="411.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">16,7%  (7)</text>
+<rect x="315.00" y="425.00" width="272.31" height="24.00" rx="7" fill="#f5b86b"/>
+<text x="599.31" y="445.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">30,8%  (12)</text>
+<text x="90.00" y="530.00" font-size="23" font-weight="700" fill="#f5f7fa" text-anchor="start">95 a 100%</text>
+<rect x="315.00" y="496.00" width="316.07" height="24.00" rx="7" fill="#77b8ff"/>
+<text x="643.07" y="516.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">35,7%  (15)</text>
+<rect x="315.00" y="530.00" width="340.38" height="24.00" rx="7" fill="#f5b86b"/>
+<text x="667.38" y="550.00" font-size="22" font-weight="700" fill="#f5f7fa" text-anchor="start">38,5%  (15)</text>
+<text x="55.00" y="704.00" font-size="25" font-weight="700" fill="#f5f7fa" text-anchor="start">El vespertino concentra más alumnos en 90–95%; el matutino, por debajo de 90%.</text>
+<text x="55.00" y="752.00" font-size="19" font-weight="400" fill="#b8c5d6" text-anchor="start">Fuente: resultados finales UTEC · porcentaje calculado dentro de cada turno. Las barras no miden causalidad.</text>
+</g></svg>

@@ -1,0 +1,166 @@
+{
+  "n": 81,
+  "estadisticas": {
+    "matutino": {
+      "n": 42,
+      "media": 90.51428571428572,
+      "varianza": 38.169848299319725,
+      "desviacion": 6.178175159326557,
+      "minimo": 74.93,
+      "p25": 85.895,
+      "p50": 91.465,
+      "p75": 96.3775,
+      "p90": 97.148,
+      "p95": 97.7795,
+      "maximo": 98.56,
+      "iqr": 10.482500000000002
+    },
+    "vespertino": {
+      "n": 39,
+      "media": 90.48769230769231,
+      "varianza": 54.34799723865878,
+      "desviacion": 7.372109415808937,
+      "minimo": 71.76,
+      "p25": 86.79,
+      "p50": 93.58,
+      "p75": 96.08,
+      "p90": 97.49,
+      "p95": 97.739,
+      "maximo": 97.95,
+      "iqr": 9.289999999999992
+    },
+    "general": {
+      "n": 81,
+      "media": 90.50148148148148,
+      "varianza": 45.959503978052126,
+      "desviacion": 6.779343919440297,
+      "minimo": 71.76,
+      "p25": 85.91,
+      "p50": 92.93,
+      "p75": 96.26,
+      "p90": 97.43,
+      "p95": 97.79,
+      "maximo": 98.56,
+      "iqr": 10.350000000000009
+    }
+  },
+  "distribucion": {
+    "general": [
+      {
+        "desde": 0,
+        "hasta": 70,
+        "incluye_hasta": false,
+        "cantidad": 0,
+        "porcentaje": 0.0
+      },
+      {
+        "desde": 70,
+        "hasta": 80,
+        "incluye_hasta": false,
+        "cantidad": 7,
+        "porcentaje": 8.641975308641975
+      },
+      {
+        "desde": 80,
+        "hasta": 90,
+        "incluye_hasta": false,
+        "cantidad": 25,
+        "porcentaje": 30.864197530864196
+      },
+      {
+        "desde": 90,
+        "hasta": 95,
+        "incluye_hasta": false,
+        "cantidad": 19,
+        "porcentaje": 23.45679012345679
+      },
+      {
+        "desde": 95,
+        "hasta": 100,
+        "incluye_hasta": true,
+        "cantidad": 30,
+        "porcentaje": 37.03703703703704
+      }
+    ],
+    "matutino": [
+      {
+        "desde": 0,
+        "hasta": 90,
+        "incluye_hasta": false,
+        "cantidad": 20,
+        "porcentaje": 47.61904761904762
+      },
+      {
+        "desde": 90,
+        "hasta": 95,
+        "incluye_hasta": false,
+        "cantidad": 7,
+        "porcentaje": 16.666666666666668
+      },
+      {
+        "desde": 95,
+        "hasta": 100,
+        "incluye_hasta": true,
+        "cantidad": 15,
+        "porcentaje": 35.714285714285715
+      }
+    ],
+    "vespertino": [
+      {
+        "desde": 0,
+        "hasta": 90,
+        "incluye_hasta": false,
+        "cantidad": 12,
+        "porcentaje": 30.76923076923077
+      },
+      {
+        "desde": 90,
+        "hasta": 95,
+        "incluye_hasta": false,
+        "cantidad": 12,
+        "porcentaje": 30.76923076923077
+      },
+      {
+        "desde": 95,
+        "hasta": 100,
+        "incluye_hasta": true,
+        "cantidad": 15,
+        "porcentaje": 38.46153846153846
+      }
+    ]
+  },
+  "umbrales": [
+    {
+      "nota": 70,
+      "cantidad": 81,
+      "porcentaje": 100.0
+    },
+    {
+      "nota": 80,
+      "cantidad": 74,
+      "porcentaje": 91.35802469135803
+    },
+    {
+      "nota": 90,
+      "cantidad": 49,
+      "porcentaje": 60.49382716049383
+    },
+    {
+      "nota": 95,
+      "cantidad": 30,
+      "porcentaje": 37.03703703703704
+    },
+    {
+      "nota": 97,
+      "cantidad": 11,
+      "porcentaje": 13.580246913580247
+    }
+  ],
+  "comparacion": {
+    "diferencia_media_mat_menos_ves": 0.026593406593406144,
+    "diferencia_mediana_ves_menos_mat": 2.114999999999995,
+    "diferencia_desviacion_ves_menos_mat": 1.1939342564823798
+  },
+  "debajo_80": 7,
+  "debajo_90": 32
+}

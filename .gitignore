@@ -2,12 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
-data/*
-!data/README.md
+data/privado/
 *.pdf
 *.docx
-*.xlsx
-*.txt
-!requirements-pdf.txt
 .env
-
