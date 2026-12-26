@@ -14,7 +14,7 @@ Los 81 alumnos del listado alcanzaron el mínimo de aprobación (70%). **49 de 8
 
 ![Comparación de los turnos](assets/02-turnos.svg)
 
-Los turnos matutino (42 alumnos) y vespertino (39 alumnos) tienen medias casi idénticas: **90,51% y 90,49%**. Sin embargo, el 42,9% del matutino y el 30,8% del vespertino quedaron por debajo de 90%. Quince alumnos de cada turno alcanzaron 95%: por el distinto tamaño de los grupos, representan 35,7% y 38,5%, respectivamente.
+Los turnos matutino (42 alumnos) y vespertino (39 alumnos) tienen medias casi idénticas: **90,51% y 90,49%**. Sin embargo, el 47,6% del matutino (20 de 42) y el 30,8% del vespertino (12 de 39) quedaron por debajo de 90%. Quince alumnos de cada turno alcanzaron 95%: por el distinto tamaño de los grupos, representan 35,7% y 38,5%, respectivamente.
 
 No es válido concluir que un turno es mejor: no observamos asistencia, antecedentes, dificultades individuales ni condiciones de evaluación.
 
